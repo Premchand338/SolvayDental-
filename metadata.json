@@ -1,0 +1,6 @@
+{
+  "name": "Solvay Dental",
+  "description": "Swiss clinical luxury dental practice offering comprehensive preventive, cosmetic, implant, orthodontic, and same-day emergency care with online booking and instant WhatsApp concierge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
